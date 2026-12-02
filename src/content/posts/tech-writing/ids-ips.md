@@ -435,33 +435,17 @@ False Positive를 오탐, False Negative를 미탐이라고 한다.
 
 실제로 발생한 공격 중 공격으로 올바르게 탐지한 비율이다.
 
-$$
-TPR = \frac{TP}{TP+FN}
-$$
-
 #### ② False Positive Rate(FPR)
 
 실제 정상적인 행위 중 공격으로 잘못 판단한 비율이다.
-
-$$
-FPR = \frac{FP}{FP+TN}
-$$
 
 #### ③ Precision
 
 공격으로 판단한 행위 중 실제로 공격이었던 비율이다.
 
-$$
-Precision = \frac{TP}{TP+FP}
-$$
-
 #### ④ False Negative Rate(FNR)
 
 실제로 발생한 공격 중 탐지하지 못한 공격의 비율이다.
-
-$$
-FNR = \frac{FN}{TP+FN}
-$$
 
 IDS에서 오탐이 많이 발생하면 관리자가 불필요한 경고를 확인하는 데 많은 시간을 사용하게 된다. 반면 IPS에서 오탐이 발생하면 정상적인 트래픽이 직접 차단될 수 있다.
 
