@@ -2,7 +2,7 @@
 title: "보안이슈 스크랩 - 12월"
 slug: "scrap-dec"
 category: "tech-writing"
-date: "2026-12-01"
+date: "2026-12-1"
 ---
 
 # 12월 1일
