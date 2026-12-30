@@ -106,3 +106,6 @@ College Board Cyberattack Exposes User Data and Triggers Password Resets
 - College Board temporarily suspended account registration and financial aid application services.
 
 # 11월 30일
+Critical RabbitMQ Vulnerability Allows Unauthorized Administrator Access
+- Attackers could gain administrative privileges and read, modify, or delete messages.
+- The vulnerability is tracked as GHSA-cfvg-5q96-8mhm, with a CVSS score of 9.1.
